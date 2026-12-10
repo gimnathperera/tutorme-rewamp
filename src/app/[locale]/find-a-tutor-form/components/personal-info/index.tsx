@@ -52,8 +52,8 @@ export const PersonalInfoComponent: FC<Props> = ({
           loading={isGradesLoading}
         />
         <InputText
-          label="Contact Number"
-          placeholder="Contact Number"
+          label="Contact Number (WhatsApp)"
+          placeholder="Contact Number (WhatsApp)"
           name="phoneNumber"
           type="tel"
         />
